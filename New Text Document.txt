@@ -1,0 +1,93 @@
+xml version=1.0 encoding=UTF-8
+project xmlns=httpmaven.apache.orgPOM4.0.0 xmlnsxsi=httpwww.w3.org2001XMLSchema-instance
+         xsischemaLocation=httpmaven.apache.orgPOM4.0.0 httpsmaven.apache.orgxsdmaven-4.0.0.xsd
+    modelVersion4.0.0modelVersion
+
+    parent
+        groupIdorg.springframework.bootgroupId
+        artifactIdspring-boot-starter-parentartifactId
+        version3.4.4version
+        relativePath
+    parent
+
+    groupIdcom.examplegroupId
+    artifactIdspring-ai-chatbotartifactId
+    version0.0.1-SNAPSHOTversion
+    namespring-ai-chatbotname
+    descriptionA simple chatbot powered by Spring AI and OpenAIdescription
+
+    properties
+        java.version17java.version
+        spring-ai.version1.0.0spring-ai.version
+    properties
+
+    dependencyManagement
+        dependencies
+            dependency
+                groupIdorg.springframework.aigroupId
+                artifactIdspring-ai-bomartifactId
+                version${spring-ai.version}version
+                typepomtype
+                scopeimportscope
+            dependency
+        dependencies
+    dependencyManagement
+
+    dependencies
+        dependency
+            groupIdorg.springframework.bootgroupId
+            artifactIdspring-boot-starter-webartifactId
+        dependency
+        !-- Removed OpenAI-specific dependency --
+        !-- dependency
+            groupIdorg.springframework.aigroupId
+            artifactIdspring-ai-starter-model-openaiartifactId
+        dependency --
+
+        !-- Add dependency for local model support if required --
+        dependency
+            groupIdorg.springframework.bootgroupId
+            artifactIdspring-boot-starter-testartifactId
+            scopetestscope
+        dependency
+        dependency
+            groupIdcom.github.tjakegroupId
+            artifactIdjlama-coreartifactId
+            version0.8.4version
+        dependency
+        dependency
+            groupIdorg.springframework.bootgroupId
+            artifactIdspring-boot-starter-data-jpaartifactId
+        dependency
+
+        dependency
+            groupIdcom.h2databasegroupId
+            artifactIdh2artifactId
+            scoperuntimescope
+        dependency
+        dependency
+            groupIdcom.github.tjakegroupId
+            artifactIdjlama-nativeartifactId
+            version0.8.4version
+            classifierwindows-x86_64classifier
+        dependency
+    dependencies
+
+    build
+        plugins
+            plugin
+                groupIdorg.springframework.bootgroupId
+                artifactIdspring-boot-maven-pluginartifactId
+            plugin
+            plugin
+                groupIdorg.apache.maven.pluginsgroupId
+                artifactIdmaven-compiler-pluginartifactId
+                version3.11.0version
+                configuration
+                    source17source
+                    target17target
+                configuration
+            plugin
+        plugins
+    build
+project
